@@ -1,14 +1,17 @@
+/* Container */
 .ap-container {
   padding: 24px;
   background: #f9fafb;
 }
 
+/* Title */
 .ap-title {
   font-size: 20px;
   font-weight: 600;
   margin-bottom: 20px;
 }
 
+/* Card */
 .ap-card {
   background: rgba(255, 255, 255, 0.6);
   backdrop-filter: blur(6px);
@@ -16,18 +19,27 @@
   border-radius: 12px;
   padding: 16px;
   margin-bottom: 16px;
+  transition: 0.2s ease;
 }
 
+.ap-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Section Title */
 .ap-section-title {
   font-size: 15px;
   font-weight: 600;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
+/* Center */
 .ap-center {
   text-align: center;
 }
 
+/* Avatar */
 .ap-avatar {
   width: 90px;
   height: 90px;
@@ -39,6 +51,8 @@
   font-size: 32px;
   margin: 0 auto 10px;
   overflow: hidden;
+  border: 2px solid #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
 }
 
 .ap-avatar img {
@@ -47,6 +61,31 @@
   object-fit: cover;
 }
 
+/* Grid Layout */
+.ap-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+/* Inner Grid */
+.ap-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.ap-grid-2 p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.ap-grid-2 strong {
+  color: #374151;
+}
+
+/* Button */
 .ap-actions {
   margin-top: 16px;
 }
@@ -58,13 +97,15 @@
   border: none;
   border-radius: 10px;
   cursor: pointer;
+  transition: 0.2s;
 }
 
 .ap-btn:hover {
   background: #5b21b6;
+  transform: translateY(-1px);
 }
 
-/* DARK */
+/* DARK MODE */
 .dark .ap-container {
   background: #0f172a;
 }
@@ -75,18 +116,12 @@
   color: #e5e7eb;
 }
 
-/* MAIN GRID (2 cards per row) */
-.ap-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
+.dark .ap-grid-2 strong {
+  color: #d1d5db;
 }
 
-/* INNER GRID (2/2 layout inside card) */
-.ap-grid-2 {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
+.dark .ap-avatar {
+  border-color: #1f2937;
 }
 
 /* MOBILE */

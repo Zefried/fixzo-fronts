@@ -1,0 +1,115 @@
+.vcat-container {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.vcat-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #111827;
+}
+
+details {
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  background: #ffffff;
+  overflow: hidden;
+  transition: 0.2s ease;
+}
+
+details[open] {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+}
+
+summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  transition: 0.2s ease;
+}
+
+summary:hover {
+  background: #f9fafb;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+.vcat-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.vcat-image {
+  width: 42px;
+  height: 42px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.vcat-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.vcat-children {
+  margin-left: 24px;
+  padding: 0 0 12px 14px;
+  border-left: 1px solid #e5e7eb;
+}
+
+.vcat-message,
+.vcat-error {
+  padding: 24px;
+  font-size: 15px;
+}
+
+.vcat-error {
+  color: red;
+}
+
+/* Dark Mode */
+
+.dark .vcat-container {
+  background: #0f172a;
+}
+
+.dark .vcat-title {
+  color: #f9fafb;
+}
+
+.dark details {
+  background: #111827;
+  border-color: #1f2937;
+}
+
+.dark summary:hover {
+  background: #1f2937;
+}
+
+.dark .vcat-name {
+  color: #f3f4f6;
+}
+
+.dark .vcat-image {
+  border-color: #374151;
+}
+
+.dark .vcat-children {
+  border-color: #374151;
+}
+
+summary:focus {
+  outline: none;
+}
+
+summary:focus-visible {
+  outline: none;
+}

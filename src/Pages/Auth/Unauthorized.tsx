@@ -8,7 +8,7 @@ export const Unauthorized = () => {
   const auth = useContext(AuthContext);
 
   useEffect(() => {
-    auth?.logout(); // clear token + user so that user can login again with different credentials if they want to
+    // auth?.logout(); // clear token + user so that user can login again with different credentials if they want to
   }, []);
 
   return (

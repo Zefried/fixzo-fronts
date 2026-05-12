@@ -19,6 +19,11 @@ export const WorkerDetail = () => {
     presentAddress: "XYZ Road, Guwahati",
     pin: "781001",
 
+    state: "Assam",
+    city: "Guwahati",
+    locality: "Dispur",
+    subLocality: "Ganeshguri",
+
     mobile: "9876543210",
     altMobile: "9123456780",
 
@@ -123,6 +128,32 @@ export const WorkerDetail = () => {
           </div>
         </div>
 
+        {/* LOCATION */}
+        <div className="idw-card">
+          <h3 className="idw-section-title">Worker Location</h3>
+          <div className="idw-info-grid">
+            <div>
+              <p className="idw-label">State</p>
+              <p className="idw-value">{worker.state}</p>
+            </div>
+
+            <div>
+              <p className="idw-label">City</p>
+              <p className="idw-value">{worker.city}</p>
+            </div>
+
+            <div>
+              <p className="idw-label">Locality</p>
+              <p className="idw-value">{worker.locality}</p>
+            </div>
+
+            <div>
+              <p className="idw-label">Sub Locality</p>
+              <p className="idw-value">{worker.subLocality}</p>
+            </div>
+          </div>
+        </div>
+
         {/* REGISTRATION */}
         <div className="idw-card">
           <h3 className="idw-section-title">Registration</h3>
@@ -165,9 +196,7 @@ export const WorkerDetail = () => {
           <h3 className="idw-section-title">Documents (KYC)</h3>
           <div className="idw-info-grid">
             <div>
-              <p className="idw-value">
-                {worker.documents.join(", ")}
-              </p>
+              <p className="idw-value">{worker.documents.join(", ")}</p>
             </div>
           </div>
         </div>

@@ -40,10 +40,10 @@ export const Sidebar = ({
           <div className="brand-logo">
             <img
               src="https://www.shutterstock.com/image-vector/speedo-meter-logo-vector-illustration-600nw-2688888335.jpg"
-              alt="Fixo Logo"
+              alt="FIXZO Logo"
             />
           </div>
-          {sidebarOpen && <span className="brand-name">Fixzo Dash</span>}
+          {sidebarOpen && <span className="brand-name">FIXZO Dash</span>}
         </div>
 
         {/* nav section    */}

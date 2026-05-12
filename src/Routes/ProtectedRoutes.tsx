@@ -10,8 +10,9 @@ export const ProtectedRoute = ({
   children: ReactNode; // since we're wrapping other components
   allowedRoles?: string[];
 }) => {
+ 
   const authContext = useContext(AuthContext);
-  const role = authContext?.user?.role;
+  const role = authContext?.user?.role?.name;
 
   // prevent flicker
   if (!authContext || authContext.isLoading) return null;

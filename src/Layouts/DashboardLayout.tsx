@@ -12,14 +12,16 @@ export const DashboardLayout  = () => {
   // render menu based on role
     const auth = useContext(AuthContext);
     if (!auth) return null;
-
+    
     const { user, isLoading } = auth;
+ 
+    console.log("Authenticated user:", user); // Debugging line to check user data
 
     if (isLoading) return null; // avoid flicker
 
-    const role = user?.role || "department"; // fallback
+    const role = user?.role?.name || "department";
 
-
+  
   const menu = menus[role];
   const [active,setActive] = useState<string | null>("Home");
   const [sidebarOpen,setSidebarOpen] = useState<boolean>(true);

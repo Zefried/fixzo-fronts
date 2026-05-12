@@ -2,47 +2,82 @@
 .advc-container {
   padding: 24px;
   background: #f9fafb;
+  min-height: 100vh;
 }
 
 /* Title */
 .advc-title {
-  font-size: 20px;
-  font-weight: 600;
-  margin-bottom: 20px;
-}
-
-/* Add Section */
-.advc-add-section {
-  display: flex;
-  gap: 12px;
+  font-size: 24px;
+  font-weight: 700;
   margin-bottom: 24px;
+  color: #111827;
 }
 
-/* Input */
-.advc-input {
-  padding: 12px 14px;
+/* Form Card */
+.advc-add-section {
+  background: #ffffff;
   border: 1px solid #e5e7eb;
-  border-radius: 8px;
+  border-radius: 18px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+/* Inputs */
+.advc-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
   outline: none;
+  font-size: 14px;
   font-family: system-ui;
-  transition: 0.2s;
+  background: #fff;
+  transition: 0.2s ease;
+  box-sizing: border-box;
 }
 
 .advc-input:focus {
   border-color: #6d28d9;
-  box-shadow: 0 0 0 2px rgba(109, 40, 217, 0.15);
+  box-shadow: 0 0 0 3px rgba(109, 40, 217, 0.12);
+}
+
+/* Textarea */
+textarea.advc-input {
+  min-height: 110px;
+  resize: vertical;
+}
+
+/* File Input */
+input[type="file"].advc-input {
+  padding: 10px;
+  cursor: pointer;
+}
+
+/* Checkbox */
+.advc-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #374151;
+  font-weight: 500;
 }
 
 /* Button */
 .advc-btn {
-  padding: 12px 18px;
-  background: #6d28d9;
-  color: #fff;
   border: none;
-  border-radius: 10px;
+  background: #6d28d9;
+  color: white;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
   cursor: pointer;
-  transition: 0.2s;
-  white-space: nowrap;
+  transition: 0.2s ease;
 }
 
 .advc-btn:hover {
@@ -50,13 +85,13 @@
   transform: translateY(-1px);
 }
 
-/* Card */
+/* Categories Card */
 .advc-list-section {
-  background: rgba(255, 255, 255, 0.6);
-  backdrop-filter: blur(6px);
+  background: #ffffff;
   border: 1px solid #e5e7eb;
-  border-radius: 12px;
-  padding: 16px;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
 }
 
 /* Header */
@@ -64,43 +99,28 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 12px;
 }
 
 .advc-header h2 {
-  font-size: 16px;
+  margin: 0;
+  font-size: 18px;
   font-weight: 600;
+  color: #111827;
 }
 
 /* View All */
 .advc-view-all {
-  font-size: 14px;
   color: #6d28d9;
-  padding: 6px 10px;
-  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
   cursor: pointer;
-  transition: 0.2s;
+  padding: 8px 12px;
+  border-radius: 10px;
+  transition: 0.2s ease;
 }
 
 .advc-view-all:hover {
   background: rgba(109, 40, 217, 0.08);
-}
-
-/* List */
-.advc-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.advc-item {
-  padding: 12px 14px;
-  border-bottom: 1px solid #e5e7eb;
-  font-size: 14px;
-}
-
-.advc-item:last-child {
-  border-bottom: none;
 }
 
 /* DARK MODE */
@@ -108,25 +128,45 @@
   background: #0f172a;
 }
 
-.dark .advc-input {
+.dark .advc-title {
+  color: #f3f4f6;
+}
+
+.dark .advc-add-section,
+.dark .advc-list-section {
   background: #111827;
   border-color: #1f2937;
-  color: #e5e7eb;
+}
+
+.dark .advc-input {
+  background: #0f172a;
+  border-color: #374151;
+  color: #f3f4f6;
 }
 
 .dark .advc-input:focus {
-  box-shadow: 0 0 0 2px rgba(109, 40, 217, 0.25);
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
 }
 
-.dark .advc-list-section {
-  background: rgba(17, 24, 39, 0.6);
-  border-color: #1f2937;
+.dark .advc-checkbox {
+  color: #d1d5db;
 }
 
-.dark .advc-item {
-  border-color: #1f2937;
+.dark .advc-header h2 {
+  color: #f3f4f6;
 }
 
 .dark .advc-view-all:hover {
-  background: rgba(109, 40, 217, 0.15);
+  background: rgba(139, 92, 246, 0.15);
+}
+
+.advc-success {
+  color: green;
+  font-size: 14px;
+}
+
+.advc-error {
+  color: red;
+  font-size: 14px;
 }

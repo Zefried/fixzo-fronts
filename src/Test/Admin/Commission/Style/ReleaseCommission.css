@@ -1,0 +1,108 @@
+/* container */
+.cmr-container {
+  padding: 20px;
+  max-width: 520px;
+}
+
+/* title */
+.cmr-title {
+  margin-bottom: 16px;
+}
+
+/* sections */
+.cmr-section {
+  margin-bottom: 14px;
+}
+
+/* inputs */
+.cmr-input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+/* button */
+.cmr-btn {
+  padding: 8px 12px;
+  border: none;
+  background: #222;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* links */
+.cmr-link {
+  margin-left: 8px;
+  font-size: 13px;
+  color: #555;
+  cursor: pointer;
+}
+
+/* agent list */
+.cmr-agent-item {
+  padding: 8px;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+.cmr-agent-item:hover {
+  background: #f7f7f7;
+}
+
+/* agent card */
+.cmr-agent-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+  background: #fafafa;
+}
+
+.cmr-agent-name {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.cmr-agent-meta {
+  font-size: 13px;
+  color: #555;
+}
+
+/* cards layout */
+.cmr-cards {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* cards */
+.cmr-card {
+  flex: 1;
+  min-width: 140px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #f5f5f5;
+}
+
+/* card variants */
+.cmr-card-earned {
+  background: #e8f7ee;
+}
+
+.cmr-card-pending {
+  background: #fff4e5;
+}
+
+.cmr-card-lifetime {
+  background: #eef3ff;
+}
+
+/* history list */
+.cmr-section ul {
+  margin: 6px 0 0 16px;
+  padding: 0;
+}

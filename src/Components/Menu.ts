@@ -1,4 +1,3 @@
-
 import {
   Home,
   Users,
@@ -9,9 +8,16 @@ import {
   UserPlus,
   Building,
   Layers,
-  CreditCard,
   Wallet,
   BarChart3,
+  Globe,
+  Building2,
+  Send,
+  Network,
+  Grid3X3,
+  MapPinned,
+  Eye
+
 } from "lucide-react";
 
 export type Role = "admin" | "subadmin" | "department";
@@ -29,7 +35,7 @@ export type MenuItem = {
 export const menus = {
   
   admin: [
-    { name: "Dashboard", icon: Home, path:"/dashboard"},
+    { name: "Dashboard", icon: Home, path:"/dashboard/admin"},
 
     
     {
@@ -37,47 +43,31 @@ export const menus = {
       icon: Building,
       children: [
         { name: "Category", icon: Layers, path: "/dashboard/category" },
-        { name: "Sub-category", icon: Layers, path: "/dashboard/sub-category" },
+        { name: "View Category", icon: Layers, path: "/dashboard/view-category" },
         { name: "Add Agent", icon: UserPlus, path: "/dashboard/add-agent" },
         { name: "View Agents", icon: UsersRound, path: "/dashboard/view-agents" }
       ]
     },
 
-     {
+    {
       name: "Location Master",
-      icon: Building,
+      icon: MapPinned,
       children: [
-        { name: "Category", icon: Layers, path: "/dashboard/category" },
-        { name: "Sub-category", icon: Layers, path: "/dashboard/sub-category" },
-        { name: "Add Agent", icon: UserPlus, path: "/dashboard/add-agent" },
-        { name: "View Agents", icon: UsersRound, path: "/dashboard/view-agents" }
+        { name: "State", icon: Globe, path: "/dashboard/state/create" },
+        { name: "Districts", icon: MapPinned, path: "/dashboard/districts/create" },
+        { name: "Blocks", icon: Grid3X3, path: "/dashboard/blocks" },
+        { name: "Departments", icon: Building2, path: "/dashboard/departments" }
       ]
     },
 
     {
-      name: "Departments",
-      icon: Building,
+      name: "Location Grouping",
+      icon: Network,
       children: [
-        { name: "All Departments" },
-        { name: "Create Department" }
-      ]
-    },
-
-    {
-      name: "Categories",
-      icon: Layers,
-      children: [
-        { name: "All Categories" },
-        { name: "Sub-categories" }
-      ]
-    },
-
-    {
-      name: "Payments",
-      icon: CreditCard,
-      children: [
-        { name: "Online Transactions" },
-        { name: "All Transactions" }
+        { name: "City", icon: Building2, path: "/dashboard/city" },
+        { name: "Sub Locality", icon: MapPinned, path: "/dashboard/sublocality" },
+        { name: "Grouping", icon: Layers, path: "/dashboard/grouping" },
+        { name: "View Groups", icon: Eye, path: "/dashboard/view-group" }
       ]
     },
 
@@ -85,8 +75,7 @@ export const menus = {
       name: "Commission",
       icon: Wallet,
       children: [
-        { name: "Set Commission" },
-        { name: "Release Commission" }
+        { name: "Release Commission",icon: Send, path: "/dashboard/release-commission" }
       ]
     },
 
@@ -94,8 +83,8 @@ export const menus = {
       name: "Reports",
       icon: BarChart3,
       children: [
-        { name: "Department Reports" },
-        { name: "Agent Reports" }
+        { name: "Department Reports", icon:Building2 },
+        { name: "Agent Reports", icon: UsersRound},   
       ]
     },
 
@@ -105,6 +94,7 @@ export const menus = {
       children: [
         { name: "Agent Limits" },
         { name: "Enable / Disable Accounts" }
+        
       ]
     }
   ],
@@ -120,7 +110,6 @@ export const menus = {
     },
     { name: "Orders", icon: ShoppingCart }
   ],
-
 
   department: [
     {

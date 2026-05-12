@@ -72,6 +72,15 @@ export const AgentView = () => {
             <h3 className="av-card-value">{stats.workers}</h3>
         </div>
 
+        <div
+            className="av-card av-clickable-card"
+            onClick={() => navigate("/dashboard/agent/workers")}
+            >
+            <p className="av-card-label">Inactive Workers</p>
+            <h3 className="av-card-value">{stats.workers}</h3>
+        </div>
+
+
         <div className="av-card">
           <p className="av-card-label">Total Collection</p>
           <h3 className="av-card-value">₹{stats.collection}</h3>

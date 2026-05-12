@@ -3,13 +3,28 @@ import { useState, useEffect } from "react";
 import type { ReactNode } from "react";
 
 
-type Role = "admin" | "subadmin" | "department";
-
 type User = {
   id: number;
+  agent_unique_id: string | null;
   name: string;
-  email: string;
-  role: Role;
+  department_name: string | null;
+  email: string | null;
+  phone_number: string | null;
+  email_verified_at: string | null;
+
+  role_id: number | null;
+
+  role?: {
+    id: number;
+    name: string;
+  };
+
+  state_id: number | null;
+  district_id: number | null;
+  block_id: number | null;
+  created_by: number | null;
+  created_at: string | null;
+  updated_at: string | null;
 };
 
 type AuthContextType = {

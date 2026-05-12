@@ -4,11 +4,8 @@ import {
   Users,
   Settings,
   ShoppingCart,
-  Bell,
   Menu,
-  ChevronDown,
-  Moon,
-  Sun
+
 } from "lucide-react";
 
 
